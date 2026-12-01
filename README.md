@@ -7,7 +7,7 @@ Desenvolvedor formado em **Análise e Desenvolvimento de Sistemas** pela Univers
 ### 🌱 No momento
 - 🎓 Formado em ADS (nov/2026)
 - 🏅 Certificação SAP ABAP Cloud (C_ABAPD)
-- 💼 Aberto a oportunidades como Desenvolvedor (Front-end, Back-end, Full Stack ou SAP)
+- 💼 Aberto a oportunidades como Desenvolvedor (Front-end, Back-end,  ou SAP)
 
 ### 🚀 Projetos em destaque
 
