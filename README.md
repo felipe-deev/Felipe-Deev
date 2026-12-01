@@ -1,51 +1,49 @@
-# Olá, eu sou o Felipe 👋
+## Olá, eu sou o Felipe 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **desenvolvimento web** e **inteligência artificial**. Gosto de criar soluções que automatizam tarefas e tornam a tecnologia mais prática no dia a dia.
+Desenvolvedor formado em **Análise e Desenvolvimento de Sistemas** pela Universidade Positivo (2026) e certificado **SAP Certified – Back-End Developer – ABAP Cloud**. Crio sistemas web, mobile e desktop, com foco em resolver problemas reais e em integrar inteligência artificial.
 
----
+🌐 **Portfólio:** [felipe-deev.github.io/portfolio-felipe](https://felipe-deev.github.io/portfolio-felipe/)
 
-## 🌱 No momento
+### 🌱 No momento
+- 🎓 Formado em ADS (nov/2026)
+- 🏅 Certificação SAP ABAP Cloud (C_ABAPD)
+- 💼 Aberto a oportunidades como Desenvolvedor (Front-end, Back-end, Full Stack ou SAP)
 
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas
-- 🤖 Evoluindo o **JARBIS**, meu assistente de voz com IA local
-- 💼 Aberto a oportunidades de **estágio** e **projetos** em desenvolvimento web e IA
+### 🚀 Projetos em destaque
 
----
+> 🔒 Os repositórios destes projetos são privados. Posso apresentar o código e uma demonstração em entrevista.
 
-## 🚀 Projetos em destaque
+#### 📦 StockFix – Estoque, compras e vendas
+Sistema com cara de ERP para um pequeno negócio que compra no atacado e revende em partes na Shopee, no Mercado Livre e no TikTok Shop.
+- Compras com custo médio, separação de caixas em pacotes e etiquetas com código de barras
+- Leitura de QR Code pela câmera do celular e baixa automática de estoque nas vendas
+- **Tecnologias:** Next.js · React · Supabase · PostgreSQL · Expo
 
-> 🔒 Os repositórios destes projetos são privados. Posso apresentar o código e uma demonstração mediante solicitação.
+#### ⚡ VOLT PC – Otimizador para Windows
+App desktop que mostra a saúde do computador e ajuda a deixá-lo mais rápido.
+- Índice de saúde de 0 a 100 e monitoramento em tempo real de CPU, memória, GPU e disco
+- Sugere apps para remover, sem alterar nada sem a confirmação do usuário
+- **Tecnologias:** Electron · JavaScript · Node.js
 
-### 🤖 JARBIS — Assistente de voz com IA
-Assistente virtual para desktop, controlado por voz, inspirado no Jarvis.
-- Reconhecimento de voz local com **Whisper** e IA local com **Ollama**
-- Executa comandos no computador: abre aplicativos, pastas e sites
-- Cria e executa projetos (como jogos em HTML) a partir de pedidos falados
-- Controle de autorização para ações sensíveis e medição de desempenho por comando
-- **Tecnologias:** Electron, Node.js, Python, Whisper, Ollama
+#### 🎙️ Assistente de voz desktop
+Assistente pessoal para o computador, com comandos por voz, voz personalizada e avatar 3D.
+- Integração com APIs de vários provedores de IA (LLMs), com troca entre eles
+- Avatar 3D holográfico, em modo painel e flutuante
+- **Tecnologias:** Electron · Node.js · JavaScript · APIs de IA
 
-### 🛒 Sistema de Vendas
-Sistema web completo de gestão de vendas, do cadastro de produtos à finalização de pedidos.
-- Cadastro e gerenciamento de produtos
-- Carrinho de compras e finalização de pedidos
-- **Tecnologias:** PHP, HTML, JavaScript
+#### 📅 Agendamento para barbearia
+Site de agendamento online com área do cliente e painel administrativo.
+- **Tecnologias:** HTML · CSS · JavaScript · MySQL
 
-### 📅 Sistema de Agendamento Online
-Plataforma web para agendamento de serviços, com interface amigável e responsiva.
-- Gerenciamento de horários disponíveis
-- Interface adaptada para celular e computador
-- **Tecnologias:** PHP, HTML, JavaScript
+### 🛠️ Tecnologias
+- **Front-end:** JavaScript · React · Next.js · HTML · CSS
+- **Back-end:** Node.js · Python · PHP · Java
+- **Banco de dados:** PostgreSQL · MySQL · Supabase
+- **Desktop e mobile:** Electron · Expo
+- **SAP:** ABAP Cloud
+- **Outros:** C · C++ · Git · GitHub · Integração com APIs de IA
 
----
-
-## 🛠️ Tecnologias
-
-- **Linguagens e web:** PHP · JavaScript · HTML · CSS · Python
-- **Desktop e back-end:** Node.js · Electron
-- **IA e automação:** Whisper · Ollama · Integração com APIs
-
----
-
-## 📫 Contato
-
-✉️ felipe.borges.deev@gmail.com
+### 📫 Contato
+- ✉️ felipe.borges.deev@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/felipe-lima-8b131640b/)
+- 🌐 [Portfólio](https://felipe-deev.github.io/portfolio-felipe/)
