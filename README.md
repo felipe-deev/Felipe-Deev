@@ -7,7 +7,7 @@ Desenvolvedor formado em **Análise e Desenvolvimento de Sistemas** pela Univers
 ### 🌱 No momento
 - 🎓 Formado em ADS (nov/2026)
 - 🏅 Certificação SAP ABAP Cloud (C_ABAPD)
-- 💼 Aberto a oportunidades como Desenvolvedor (Front-end, Back-end,  ou SAP)
+- 💼 Aberto a oportunidades como Desenvolvedor Júnior (Front-end, Back-end ou SAP)
 
 ### 🚀 Projetos em destaque
 
@@ -45,5 +45,3 @@ Site de agendamento online com área do cliente e painel administrativo.
 
 ### 📫 Contato
 - ✉️ felipe.borges.deev@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/felipe-lima-8b131640b/)
-- 🌐 [Portfólio](https://felipe-deev.github.io/portfolio-felipe/)
