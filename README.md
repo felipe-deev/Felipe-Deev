@@ -35,6 +35,10 @@ Assistente pessoal para o computador, com comandos por voz, voz personalizada e 
 Site de agendamento online com área do cliente e painel administrativo.
 - **Tecnologias:** HTML · CSS · JavaScript · MySQL
 
+### 📜 Certificações e cursos
+- 🏅 **SAP Certified – Back-End Developer – ABAP Cloud** (C_ABAPD) – SAP, set/2026
+- 📘 **SAP ABAP – Aprenda partindo do zero 2026** – Udemy, 30,5 horas, dez/2026 ([ver certificado](https://www.udemy.com/certificate/UC-e4dc350d-bb92-44ca-a0f3-9fc9bcd805c0/))
+
 ### 🛠️ Tecnologias
 - **Front-end:** JavaScript · React · Next.js · HTML · CSS
 - **Back-end:** Node.js · Python · PHP · Java
